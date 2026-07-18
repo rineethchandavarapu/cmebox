@@ -1,0 +1,11 @@
+{
+  "name": "seeme",
+  "version": "1.0.0",
+  "description": "SeeMe Document Intelligence Platform",
+  "private": true,
+  "scripts": {
+    "dev": "node dev.js",
+    "build": "node client/node_modules/.bin/vite.cmd build --config client/vite.config.ts",
+    "start": "node server/node_modules/.bin/tsx.cmd server/src/index.ts"
+  }
+}
